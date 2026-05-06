@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matcha Kyoto</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+    }
+
+    .card {
+      text-align: center;
+      background: rgba(255,255,255,0.08);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      width: 300px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .profile {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      margin: 10px 0 5px;
+    }
+
+    p {
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .link {
+      display: block;
+      margin: 12px 0;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .ig { background: #E1306C; }
+    .tiktok { background: #000000; }
+    .fb { background: #1877F2; }
+    .wa { background: #25D366; }
+
+    .link:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/100" class="profile">
+    
+    <h2>RX KING INDONESIA</h2>
+    <p>RX KING NYA AKANG JEFRI</p>
+
+    <a href="https://instagram.com/" class="link ig" target="_blank">
+      Instagram
+    </a>
+
+    <a href="https://tiktok.com/" class="link tiktok" target="_blank">
+      TikTok
+    </a>
+
+    <a href="https://facebook.com/" class="link fb" target="_blank">
+      Facebook
+    </a>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/621234450?text=Halo%20saya%20mau%20Liat%20Liat%20motornya%20dong" 
+       class="link wa" target="_blank">
+      Order via WhatsApp
+    </a>
+
+  </div>
+
+</body>
+</html>
